@@ -1,0 +1,16 @@
+streamlit
+yfinance
+pandas
+numpy
+plotly
+scikit-learn
+xgboost
+statsmodels
+torch
+transformers
+google-generativeai
+python-dotenv
+beautifulsoup4
+lxml
+requests
+watchdog
